@@ -1,0 +1,21 @@
+.header {
+  background: linear-gradient(90deg, #2d2d8a, #5c2d91);
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.header nav {
+  margin-top: 10px;
+}
+
+.header a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}

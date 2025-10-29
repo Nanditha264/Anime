@@ -1,0 +1,44 @@
+.anime-card {
+  background-color: #181828;
+  border-radius: 12px;
+  width: 240px;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.anime-card:hover {
+  transform: scale(1.05);
+}
+
+.anime-img {
+  width: 100%;
+  border-radius: 8px;
+  height: 340px;
+  object-fit: cover;
+}
+
+.anime-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.no-video {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #5c2d91;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.view-btn:hover {
+  background: #7a45b5;
+}
